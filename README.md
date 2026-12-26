@@ -4,7 +4,7 @@
 
 <h1 align="center">Hi, I'm Mariam 👋</h1>
 
-<p align="center">I help open source projects become <b>easier to use</b> and <b>easier to contribute to</b>.</p>
+<p align="center">I want to help open source projects become <b>easier to use</b> and <b>easier to contribute to</b>.</p>
 
 <p align="center">
 <a href="https://mariam-salem.vercel.app"><img src="https://img.shields.io/badge/Portfolio-17386F?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
@@ -42,7 +42,9 @@
 
 <p align="center">Also on GitHub: <a href="https://github.com/m2a8re/Tariqak"><b>Tariqak</b></a>, an intercity mobility app with UI/UX for driver and passenger journeys.</p>
 
-<h2 align="center">📁 More projects</h2>
+<details>
+<summary><b>📁 See all projects</b> (click to open)</summary>
+
 
 ### 🎨 Product design and UX
 
@@ -72,6 +74,8 @@
 | [**PM Circle**](https://github.com/m2a8re/pm-circle-case-study) | First Project Management Circle at Mansoura University |
 | [**Mega Podcast**](https://github.com/m2a8re/mega-podcast-case-study) | Led the team for seasons 2 and 3 |
 | [**Magicoders**](https://github.com/m2a8re/magicoders-case-study) | Tech event for kids |
+
+</details>
 
 <h2 align="center">🏆 Leadership</h2>
 
