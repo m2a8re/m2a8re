@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Mariam Salem
+**Product Designer & Project Manager** · Where empathy meets pixels.
 
-<!--
-**m2a8re/m2a8re** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at Mansoura University (Class of 2027).
 
-Here are some ideas to get you started:
+## Featured work
+### [URBANOVA](https://github.com/Urbanoova)
+Graduation project: a decision-support platform that turns 2D blueprints into environmental insights for climate-resilient design.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [Tariqak](https://github.com/m2a8re/Tariqak)
+Intercity mobility app: UI/UX for driver and passenger journeys.
+
+## Toolbox
+Figma · Adobe XD · HTML · CSS · JavaScript · C# · SQL · Power BI
+
+## Contact
+[Portfolio](https://mariam-salem.vercel.app) · [LinkedIn](https://www.linkedin.com/in/mariam-salem-uix)
