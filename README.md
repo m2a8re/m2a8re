@@ -36,6 +36,38 @@
 </tr>
 </table>
 
+<h2 align="center">📁 More projects</h2>
+
+### 🎨 Product design and UX
+
+| Project | What it is |
+|---|---|
+| [**Slinder**](https://mariam-salem.vercel.app/#slinder) | Gas delivery website for Kuwait, redesigned |
+| [**Sejily**](https://mariam-salem.vercel.app/#sejily) | Healthcare and AI: scattered medical reports in one clear profile |
+| [**Rukn HR**](https://mariam-salem.vercel.app/#rukn-hr) | Concept: HR management system for attendance, leave, payroll and hiring |
+| [**Anatomy Lab**](https://mariam-salem.vercel.app/#anatomy) | AI medical edtech: mobile app redesign for medical students |
+| [**ECOVA**](https://mariam-salem.vercel.app/#ecova) | Concept: sustainable store where every green claim comes with its proof |
+| [**Cinemate**](https://mariam-salem.vercel.app/#cinemate) | Cinema booking app |
+| [**Sala**](https://mariam-salem.vercel.app/#sala) | Marketplace for products made in Egypt |
+
+### 🖌️ Brand and web
+
+| Project | What it is |
+|---|---|
+| [**BADAL**](https://mariam-salem.vercel.app/#badal) | Brand and web platform where students trade skills |
+| [**NUIT Fragrances**](https://mariam-salem.vercel.app/#nuit) | Print design for a perfume brand |
+
+### 🗂️ Project management and leadership
+
+| Project | What it is |
+|---|---|
+| [**MEGFAIR 2.0**](https://mariam-salem.vercel.app/#megfair) | Career fair that grew from 350 to 1,500+ registrations |
+| [**MEGFAIR 1.0**](https://mariam-salem.vercel.app/#megfair-1) | First edition of the career fair, built from nothing |
+| [**Skill Sparks**](https://mariam-salem.vercel.app/#skill-sparks) | Training camp run with ITI |
+| [**PM Circle**](https://mariam-salem.vercel.app/#pm-circle) | First Project Management Circle at Mansoura University |
+| [**Mega Podcast**](https://mariam-salem.vercel.app/#megcast) | Led the team for seasons 2 and 3 |
+| [**Magicoders**](https://mariam-salem.vercel.app/#magicoders) | Tech event for kids |
+
 <h2 align="center">🏆 Leadership</h2>
 
 <p align="center">Head of Project Management, MEGA Team MU<br>Founder, Project Management Circle (Mansoura University)<br>Innovation Ambassador, TIEC</p>
