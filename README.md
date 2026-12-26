@@ -25,16 +25,20 @@
 
 <table width="100%">
 <tr>
-<td width="50%" valign="top">
-<h3 align="center"><a href="https://github.com/Urbanoova">URBANOVA</a></h3>
-<p align="center">Graduation project: turns 2D blueprints into environmental insights for climate-resilient design.</p>
+<td width="33%" valign="top">
+<a href="https://github.com/m2a8re/urbanova-case-study"><img src="https://mariam-salem.vercel.app/img/urbanova/model.webp" width="100%" alt="URBANOVA"></a>
+<h3 align="center"><a href="https://github.com/m2a8re/urbanova-case-study">URBANOVA</a></h3>
+<p align="center">Turns a 2D map into a 3D model to test cooler streets. Winner of EGP 90,000.</p>
 </td>
-<td width="50%" valign="top">
-<h3 align="center"><a href="https://github.com/m2a8re/Tariqak">Tariqak</a></h3>
-<p align="center">Intercity mobility app: UI/UX for driver and passenger journeys.</p>
+<td width="33%" valign="top">
+<a href="https://github.com/m2a8re/megfair-case-study"><img src="https://mariam-salem.vercel.app/img/shots/megfair-1.webp" width="100%" alt="MEGFAIR 2.0"></a>
+<h3 align="center"><a href="https://github.com/m2a8re/megfair-case-study">MEGFAIR 2.0</a></h3>
+<p align="center">Career fair that grew from 350 to 1,500+ registrations.</p>
 </td>
 </tr>
 </table>
+
+<p align="center">Also on GitHub: <a href="https://github.com/m2a8re/Tariqak"><b>Tariqak</b></a>, an intercity mobility app with UI/UX for driver and passenger journeys.</p>
 
 <h2 align="center">📁 More projects</h2>
 
@@ -61,8 +65,6 @@
 
 | Project | What it is |
 |---|---|
-| [**MEGFAIR 2.0**](https://mariam-salem.vercel.app/#megfair) | Career fair that grew from 350 to 1,500+ registrations |
-| [**MEGFAIR 1.0**](https://mariam-salem.vercel.app/#megfair-1) | First edition of the career fair, built from nothing |
 | [**Skill Sparks**](https://mariam-salem.vercel.app/#skill-sparks) | Training camp run with ITI |
 | [**PM Circle**](https://mariam-salem.vercel.app/#pm-circle) | First Project Management Circle at Mansoura University |
 | [**Mega Podcast**](https://mariam-salem.vercel.app/#megcast) | Led the team for seasons 2 and 3 |
