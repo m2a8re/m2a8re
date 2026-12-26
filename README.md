@@ -48,30 +48,30 @@
 
 | Project | What it is |
 |---|---|
-| [**Slinder**](https://github.com/m2a8re/case-studies/blob/main/Slinder.md) | Gas delivery website for Kuwait, redesigned |
-| [**Sejily**](https://github.com/m2a8re/case-studies/blob/main/Sejily.md) | Healthcare and AI: scattered medical reports in one clear profile |
-| [**Rukn HR**](https://github.com/m2a8re/case-studies/blob/main/Rukn-HR.md) | Concept: HR management system for attendance, leave, payroll and hiring |
-| [**Anatomy Lab**](https://github.com/m2a8re/case-studies/blob/main/Anatomy-Lab.md) | AI medical edtech: mobile app redesign for medical students |
-| [**ECOVA**](https://github.com/m2a8re/case-studies/blob/main/ECOVA.md) | Concept: sustainable store where every green claim comes with its proof |
-| [**Cinemate**](https://github.com/m2a8re/case-studies/blob/main/Cinemate.md) | Cinema booking app |
-| [**Sala**](https://github.com/m2a8re/case-studies/blob/main/Sala.md) | Marketplace for products made in Egypt |
+| [**Slinder**](https://github.com/m2a8re/slinder-case-study) | Gas delivery website for Kuwait, redesigned |
+| [**Sejily**](https://github.com/m2a8re/sejily-case-study) | Healthcare and AI: scattered medical reports in one clear profile |
+| [**Rukn HR**](https://github.com/m2a8re/rukn-hr-case-study) | Concept: HR management system for attendance, leave, payroll and hiring |
+| [**Anatomy Lab**](https://github.com/m2a8re/anatomy-lab-case-study) | AI medical edtech: mobile app redesign for medical students |
+| [**ECOVA**](https://github.com/m2a8re/ecova-case-study) | Concept: sustainable store where every green claim comes with its proof |
+| [**Cinemate**](https://github.com/m2a8re/cinemate-case-study) | Cinema booking app |
+| [**Sala**](https://github.com/m2a8re/sala-case-study) | Marketplace for products made in Egypt |
 
 ### 🖌️ Brand and web
 
 | Project | What it is |
 |---|---|
-| [**BADAL**](https://github.com/m2a8re/case-studies/blob/main/BADAL.md) | Brand and web platform where students trade skills |
-| [**NUIT Fragrances**](https://github.com/m2a8re/case-studies/blob/main/NUIT-Fragrances.md) | Print design for a perfume brand |
+| [**BADAL**](https://github.com/m2a8re/badal-case-study) | Brand and web platform where students trade skills |
+| [**NUIT Fragrances**](https://github.com/m2a8re/nuit-fragrances-case-study) | Print design for a perfume brand |
 
 ### 🗂️ Project management and leadership
 
 | Project | What it is |
 |---|---|
-| [**MEGFAIR 1.0**](https://github.com/m2a8re/case-studies/blob/main/MEGFAIR-1.md) | First edition of the career fair, built from nothing |
-| [**Skill Sparks**](https://github.com/m2a8re/case-studies/blob/main/Skill-Sparks.md) | Training camp run with ITI |
-| [**PM Circle**](https://github.com/m2a8re/case-studies/blob/main/PM-Circle.md) | First Project Management Circle at Mansoura University |
-| [**Mega Podcast**](https://github.com/m2a8re/case-studies/blob/main/Mega-Podcast.md) | Led the team for seasons 2 and 3 |
-| [**Magicoders**](https://github.com/m2a8re/case-studies/blob/main/Magicoders.md) | Tech event for kids |
+| [**MEGFAIR 1.0**](https://github.com/m2a8re/megfair-1-case-study) | First edition of the career fair, built from nothing |
+| [**Skill Sparks**](https://github.com/m2a8re/skill-sparks-case-study) | Training camp run with ITI |
+| [**PM Circle**](https://github.com/m2a8re/pm-circle-case-study) | First Project Management Circle at Mansoura University |
+| [**Mega Podcast**](https://github.com/m2a8re/mega-podcast-case-study) | Led the team for seasons 2 and 3 |
+| [**Magicoders**](https://github.com/m2a8re/magicoders-case-study) | Tech event for kids |
 
 <h2 align="center">🏆 Leadership</h2>
 
