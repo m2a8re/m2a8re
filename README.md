@@ -1,3 +1,5 @@
+<p align="center"><a href="https://mariam-salem.vercel.app"><b>🌐 Visit my portfolio</b></a> · <a href="https://github.com/m2a8re/case-studies">📂 All case studies</a> · <a href="https://www.linkedin.com/in/mariam-salem-uix">LinkedIn</a></p>
+
 <a href="https://mariam-salem.vercel.app"><img src="banner.jpg" width="100%" alt="Mariam Salem, Product designer and project manager. When pixels meet empathy."></a>
 
 <h1 align="center">Hi, I'm Mariam 👋</h1>
@@ -46,29 +48,30 @@
 
 | Project | What it is |
 |---|---|
-| [**Slinder**](https://mariam-salem.vercel.app/#slinder) | Gas delivery website for Kuwait, redesigned |
-| [**Sejily**](https://mariam-salem.vercel.app/#sejily) | Healthcare and AI: scattered medical reports in one clear profile |
-| [**Rukn HR**](https://mariam-salem.vercel.app/#rukn-hr) | Concept: HR management system for attendance, leave, payroll and hiring |
-| [**Anatomy Lab**](https://mariam-salem.vercel.app/#anatomy) | AI medical edtech: mobile app redesign for medical students |
-| [**ECOVA**](https://mariam-salem.vercel.app/#ecova) | Concept: sustainable store where every green claim comes with its proof |
-| [**Cinemate**](https://mariam-salem.vercel.app/#cinemate) | Cinema booking app |
-| [**Sala**](https://mariam-salem.vercel.app/#sala) | Marketplace for products made in Egypt |
+| [**Slinder**](https://github.com/m2a8re/case-studies/blob/main/Slinder.md) | Gas delivery website for Kuwait, redesigned |
+| [**Sejily**](https://github.com/m2a8re/case-studies/blob/main/Sejily.md) | Healthcare and AI: scattered medical reports in one clear profile |
+| [**Rukn HR**](https://github.com/m2a8re/case-studies/blob/main/Rukn-HR.md) | Concept: HR management system for attendance, leave, payroll and hiring |
+| [**Anatomy Lab**](https://github.com/m2a8re/case-studies/blob/main/Anatomy-Lab.md) | AI medical edtech: mobile app redesign for medical students |
+| [**ECOVA**](https://github.com/m2a8re/case-studies/blob/main/ECOVA.md) | Concept: sustainable store where every green claim comes with its proof |
+| [**Cinemate**](https://github.com/m2a8re/case-studies/blob/main/Cinemate.md) | Cinema booking app |
+| [**Sala**](https://github.com/m2a8re/case-studies/blob/main/Sala.md) | Marketplace for products made in Egypt |
 
 ### 🖌️ Brand and web
 
 | Project | What it is |
 |---|---|
-| [**BADAL**](https://mariam-salem.vercel.app/#badal) | Brand and web platform where students trade skills |
-| [**NUIT Fragrances**](https://mariam-salem.vercel.app/#nuit) | Print design for a perfume brand |
+| [**BADAL**](https://github.com/m2a8re/case-studies/blob/main/BADAL.md) | Brand and web platform where students trade skills |
+| [**NUIT Fragrances**](https://github.com/m2a8re/case-studies/blob/main/NUIT-Fragrances.md) | Print design for a perfume brand |
 
 ### 🗂️ Project management and leadership
 
 | Project | What it is |
 |---|---|
-| [**Skill Sparks**](https://mariam-salem.vercel.app/#skill-sparks) | Training camp run with ITI |
-| [**PM Circle**](https://mariam-salem.vercel.app/#pm-circle) | First Project Management Circle at Mansoura University |
-| [**Mega Podcast**](https://mariam-salem.vercel.app/#megcast) | Led the team for seasons 2 and 3 |
-| [**Magicoders**](https://mariam-salem.vercel.app/#magicoders) | Tech event for kids |
+| [**MEGFAIR 1.0**](https://github.com/m2a8re/case-studies/blob/main/MEGFAIR-1.md) | First edition of the career fair, built from nothing |
+| [**Skill Sparks**](https://github.com/m2a8re/case-studies/blob/main/Skill-Sparks.md) | Training camp run with ITI |
+| [**PM Circle**](https://github.com/m2a8re/case-studies/blob/main/PM-Circle.md) | First Project Management Circle at Mansoura University |
+| [**Mega Podcast**](https://github.com/m2a8re/case-studies/blob/main/Mega-Podcast.md) | Led the team for seasons 2 and 3 |
+| [**Magicoders**](https://github.com/m2a8re/case-studies/blob/main/Magicoders.md) | Tech event for kids |
 
 <h2 align="center">🏆 Leadership</h2>
 
